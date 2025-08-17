@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>place your order</title>
+    <style>
+body {
+    background: url('image/9493191.jpg') center center/cover no-repeat;
+    position: relative;
+    min-height: 100vh;
+    
+    }
+    form {
+        max-width: 600px;
+        margin: 50px auto;
+        padding: 20px;
+        background: rgba(255, 255, 255, 0.8);
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    input,textarea,select {
+        width: 100%;
+        padding: 10px;
+        margin: 10px 0;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+    button {
+        background-color: #d84646;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        width: 100%;
+        cursor: pointer;
+    }
+    button:hover {
+        background-color: #c03535;
+    }
+    </style>
+
+</head>
+<body>
+     
+    <a href="#" class="order-btn" onclick="document.getElementById('orderform').style.display='block'"><i class="fas fa-shopping-cart"></i>Order online</a>
+    <form id="orderform" action="mailto:vebastian@7gmail.com" method="post" enctype="text/plain">
+        <h3>place your Order Form</h3>
+        <lable>name</lable>
+        <input type="text" name="name"  required>
+        <label>phone</label>
+        <input type="tel" name="phone" required>
+        <label>choose item</label>
+        <select name="item" required>
+            <option value="Espresso">Espresso</option>
+            <option value="Cappuccino">Cappuccino</option>
+            <option value="Latte">Latte</option>
+            <option value="Mocha">Mocha</option>
+            <option value="Americano">Americano</option>
+            <option value="Iced Coffee">Iced Coffee</option>
+            <option value="Tea">Tea</option>
+            <option value="Pastries">Pastries</option>
+        </select>
+        <label>quantity</label>
+        <input type="number" name="quantity" min="1" required>
+        <label>delivery address</label>
+        <textarea name="address" rows="4" placeholder="Enter your delivery address" required></textarea>
+        <button type="submit">Submit Order</button>
+        </form>
+        
+    
+</body>
+</html>

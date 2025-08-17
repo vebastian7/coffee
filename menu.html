@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/v4-shims.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/fontawesome.min.css">
+</head>
+<style>
+body {
+    background: url('image/9493191.jpg') center center/cover no-repeat;
+    position: relative;
+    min-height: 100vh;
+    margin: 0;
+    text-align: center;
+}
+body
+        .menu-container {
+            max-width: 1300px;
+            margin: 80px auto 40px auto;
+            padding: 32px;
+            text-align: center;
+        }
+        .menu-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 32px;
+            justify-content: center;
+        }
+        .menu-card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            padding: 20px;
+            width: 250px;
+            text-align: center;
+            box-sizing: border-box;
+           }   margin-botto
+        .menu-title {
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 8px;
+        }
+        .menu-desc {
+            color: #555;
+            margin-bottom: 8px;
+        }
+        .menu-price {
+            color: #007bff;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .social-icons {
+          text-align: center;  
+            margin-top: 0 15px;
+        }
+        .social-icons{
+            text-decoration: none;
+            color: #d84646;
+            font-size: 40px;
+            transition: 0.3s;
+        }
+        .social-icons a.facebook{
+            color: #3b5998;}
+        .social-icons a.instagram{
+            color: #e1306c;}
+        .social-icons a.twitter{
+            color: #1da1f2;}
+        .social-icons a.whatsapp{
+            color: #25d366;}
+            .social-icons a:hover{
+                opacity: 0.7;
+            }
+            .order-btn {
+                text-align: center;
+            background-color: #d84646;
+            color: #fff;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+            font-size: 18px;
+            width: 200px;
+            display: inline-block;
+            margin-top: 20px;
+            transition: 0.3s;}
+        .order-btn:hover {
+            background-color: #c03535;
+        }
+        #orderform {
+            display: none;
+            margin: 20px auto;
+            max-width: 400px;
+            padding: 20px;
+            border:1px solid #ccc;
+            border-radius: 8px;
+        }
+        #orderform input, #orderform textarea #orderform select {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        #orderform button {
+            background-color: #d84646;
+            color: white;
+           border:none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        #orderform button:hover {
+            background-color: #c03535;
+        }
+
+</style>
+<body>
+    <nav style="position: absolute;
+        top: 0;
+        right: 0;
+        background-color: #f8f8f8;
+        padding: 10px 30px;
+        text-align:right;
+        text-decoration: none;
+        border-bottom-left-radius: 15px;">
+        <a href="index.html" style="color:#d84646;text-decoration: none;margin: 10;">Home</a>
+        <a href="menu.html" style="color:#d84646;text-decoration: none">Menu</a>
+        <a href="our story.html" style="color:#d84646;text-decoration: none">Our Story</a>
+        <a href="contact.html" style="color:#d84646;text-decoration: none">Contact Us</a>
+    </nav>
+    <div class="menu-container">
+        
+    
+        <h1>Our Menu</h1>
+         <div>
+        <h1 style="color: #fff; text-shadow: 2px 2px 8px #000;">Explore Our Delicious Menu</h1>
+        <p style="color: #fff; text-shadow: 2px 2px 8px #000;">Crafted with love and the finest ingredients</p>
+    </div>
+
+        <div class="menu-list">
+            <div class="menu-card">
+                <div class="menu-title
+">Espresso</div>
+                <div class="menu-desc">A rich and aromatic coffee brewed to perfection.</div>
+                <div class="menu-price">$3.00</div>
+            </div>
+            <div class="menu-card">
+                <div class="menu-title">Cappuccino</div>
+                <div class="menu-desc">A classic blend of espresso, steamed milk, and foam.</div>
+                <div class="menu-price">$4.50</div>
+            </div>
+            <div class="menu-card">
+                <div class="menu-title">Latte</div>
+                <div class="menu-desc">Smooth and creamy, made with espresso and steamed milk.</div>
+                <div class="menu-price">$4.00</div>
+            </div>
+            <div class="menu-card">
+                <div class="menu-title">Mocha</div>
+                <div class="menu-desc">A delightful mix of chocolate, espresso, and steamed milk.</div>
+                <div class="menu-price">$4.75</div>
+            </div>
+            <div class="menu-card">
+                <div class="menu-title">Americano</div>
+                <div class="menu-desc">Espresso diluted with hot water for a smooth finish.</div>
+                <div class="menu-price">$3.50</div>
+            </div>
+            <div class="menu-card">
+                <div class="menu-title">Iced Coffee</div>
+                <div class="menu-desc">Refreshing cold coffee served over ice.</div>
+                <div class="menu-price">$3.25</div>
+            </div>
+            <div class="menu-card">
+                <div class="menu-title">Tea</div>
+                <div class="menu-desc">A selection of fine teas brewed to your taste.</div>
+                <div class="menu-price">$2.50</div>
+            </div>
+            <div class="menu-card">
+                <div class="menu-title">Pastries</div>
+                <div class="menu-desc">Freshly baked pastries to complement your coffee.</div>
+                <div class="menu-price">$2.00</div>
+            </div>
+        </div>
+    </div>
+    <a href="order.html" class="order-btn"><i class="fas fa-shopping-cart"></i>Order Online</a>
+    
+  
+    
+      <div class="social-icons">
+        <a href="https://www.facebook.com" target="_blank"class="facebook"><i class="fab fa-facebook"></i></a>
+        <a href="https://www.instagram.com/itx.qaris" target="_blank" class="instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.twitter.com" target="_blank"class="twitter"><i class="fab fa-twitter"></i></a>
+        <a href="https://www.linkedin.com" target="_blank"class="linkedin"><i class="fab fa-linkedin"></i></a>
+        <a href="https://www.whatsapp.com" target="_blank"class="whatsapp"><i class="fab fa-whataspp"></i>
+    </div>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/js/all.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/js/v4-shims.min.js"></script>
+
+</body>
+</html>
